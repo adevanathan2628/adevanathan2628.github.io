@@ -57,6 +57,25 @@ border-radius:30px;
 font-weight:bold;
 }
 
+nav{
+background:#020617;
+padding:20px;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:20px;
+font-size:18px;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
 footer{
 padding:25px;
 background:#020617;
@@ -69,7 +88,18 @@ margin-top:50px;
 <body>
 
 <header>
+</head>
 
+<body>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header>
 <img src="profile.jpeg" alt="A. Devanathan" width="220">
 
 <h1>A. DEVANATHAN</h1>
@@ -82,7 +112,7 @@ Learning Power BI | Excel | SQL | Python
 
 </header>
 
-<section>
+<section id="about">
 
 <h2>About Me</h2>
 
@@ -94,7 +124,7 @@ Hello! I'm A. Devanathan, an aspiring Data Analyst passionate about transforming
 
 </section>
 
-<section>
+<section id="skills">
 
 <h2>Skills</h2>
 
@@ -114,7 +144,7 @@ Hello! I'm A. Devanathan, an aspiring Data Analyst passionate about transforming
 
 </section>
 
-<section>
+<section id="contact">
 
 <h2>Contact</h2>
 
