@@ -18,7 +18,6 @@ scroll-behavior:smooth;
 body{
 background:#0f172a;
 color:white;
-text-align:center;
 }
 
 nav{
@@ -26,6 +25,7 @@ background:#020617;
 padding:18px;
 position:sticky;
 top:0;
+text-align:center;
 z-index:1000;
 }
 
@@ -43,37 +43,59 @@ color:#38bdf8;
 }
 
 header{
+text-align:center;
 padding:70px 20px;
 }
 
-img{
-width:190px;
-height:190px;
+header img{
+width:200px;
+height:200px;
 border-radius:50%;
 border:5px solid #38bdf8;
 object-fit:cover;
 }
 
-h1{
-margin-top:20px;
+header h1{
 font-size:45px;
+margin-top:20px;
+}
+
+header h2{
+color:#38bdf8;
+margin-top:10px;
+}
+
+header p{
+margin-top:15px;
+font-size:18px;
+}
+
+section{
+max-width:900px;
+margin:auto;
+padding:60px 20px;
 }
 
 h2{
 color:#38bdf8;
-margin-bottom:15px;
+margin-bottom:20px;
+text-align:center;
 }
 
-section{
-padding:60px 20px;
-max-width:900px;
-margin:auto;
+.about{
+font-size:18px;
+line-height:1.8;
+text-align:center;
+}
+
+.skills{
+text-align:center;
 }
 
 .skills span{
 display:inline-block;
 background:#38bdf8;
-color:#000;
+color:black;
 padding:12px 22px;
 margin:10px;
 border-radius:30px;
@@ -85,19 +107,6 @@ transition:.3s;
 transform:scale(1.08);
 }
 
-.project{
-background:#1e293b;
-padding:25px;
-border-radius:15px;
-margin:20px 0;
-transition:.3s;
-}
-
-.project:hover{
-transform:translateY(-5px);
-box-shadow:0 0 20px rgba(56,189,248,.3);
-}
-
 .button{
 display:inline-block;
 margin-top:20px;
@@ -107,15 +116,23 @@ color:black;
 text-decoration:none;
 font-weight:bold;
 border-radius:30px;
+transition:.3s;
 }
 
 .button:hover{
 background:white;
 }
 
+.contact{
+text-align:center;
+font-size:18px;
+line-height:2;
+}
+
 footer{
-padding:25px;
 background:#020617;
+padding:25px;
+text-align:center;
 margin-top:50px;
 }
 
@@ -131,7 +148,7 @@ margin-top:50px;
 
 <a href="#skills">Skills</a>
 
-<a href="#projects">Projects</a>
+<a href="#resume">Resume</a>
 
 <a href="#contact">Contact</a>
 
@@ -145,9 +162,7 @@ margin-top:50px;
 
 <h2>Aspiring Data Analyst</h2>
 
-<p style="margin-top:20px;font-size:18px;">
-Learning Power BI | Excel | SQL | Python
-</p>
+<p>Currently Learning Excel • SQL • Power BI • Python</p>
 
 </header>
 
@@ -155,8 +170,16 @@ Learning Power BI | Excel | SQL | Python
 
 <h2>About Me</h2>
 
-<p style="font-size:18px;line-height:1.8;">
-Hello! I'm A. Devanathan, an aspiring Data Analyst passionate about transforming raw data into meaningful insights. I am currently learning Power BI, SQL, Excel, and Python while building real-world projects to improve my analytical and problem-solving skills.
+<p class="about">
+
+Hello! I'm <b>A. Devanathan</b>, an aspiring Data Analyst from Tamil Nadu, India.
+
+I graduated in Electronics and Communication Engineering (ECE).
+
+Currently, I am learning Excel, SQL, Power BI, and Python to build a successful career in Data Analytics.
+
+I enjoy learning new technologies and continuously improving my analytical and problem-solving skills.
+
 </p>
 
 </section>
@@ -167,61 +190,27 @@ Hello! I'm A. Devanathan, an aspiring Data Analyst passionate about transforming
 
 <div class="skills">
 
-<span>Power BI</span>
-
 <span>Excel</span>
 
 <span>SQL</span>
 
+<span>Power BI</span>
+
 <span>Python</span>
-
-<span>Pandas</span>
-
-<span>GitHub</span>
 
 </div>
 
 </section>
 
-<section id="projects">
+<section id="resume">
 
-<h2>Projects</h2>
+<h2>Resume</h2>
 
-<div class="project">
+<p style="text-align:center;font-size:18px;">
 
-<h3>📊 Sales Dashboard using Power BI</h3>
+📄 Resume will be uploaded soon.
 
-<br>
-
-<p>
-Created an interactive Sales Dashboard to analyze sales performance, profit, and regional trends using Power BI.
 </p>
-
-</div>
-
-<div class="project">
-
-<h3>🐍 Python Data Analysis</h3>
-
-<br>
-
-<p>
-Performed data cleaning, visualization, and analysis using Python, Pandas, and Matplotlib.
-</p>
-
-</div>
-
-<div class="project">
-
-<h3>📈 Excel Dashboard</h3>
-
-<br>
-
-<p>
-Developed an Excel dashboard using Pivot Tables, Charts, and Slicers to visualize business data.
-</p>
-
-</div>
 
 </section>
 
@@ -229,26 +218,49 @@ Developed an Excel dashboard using Pivot Tables, Charts, and Slicers to visualiz
 
 <h2>Contact</h2>
 
-<p><b>Email:</b> devanathan5722@gmail.com</p>
+<div class="contact">
 
-<br>
+📧 <b>Email</b><br>
 
-<p>
-<b>LinkedIn:</b><br><br>
+devanathan5722@gmail.com
 
-<a class="button" href="https://www.linkedin.com/in/adevanathan26/" target="_blank">
+<br><br>
+
+📱 <b>Mobile</b><br>
+
++91 8248252797
+
+<br><br>
+
+💼 <b>LinkedIn</b><br>
+
+<a class="button"
+href="https://www.linkedin.com/in/adevnathan2628"
+target="_blank">
 
 Visit My LinkedIn
 
 </a>
 
-</p>
+<br><br>
+
+🐙 <b>GitHub</b><br>
+
+<a class="button"
+href="https://github.com/adevanathan26"
+target="_blank">
+
+Visit My GitHub
+
+</a>
+
+</div>
 
 </section>
 
 <footer>
 
-<p>© 2026 A. Devanathan | Portfolio</p>
+<p>© 2026 A. Devanathan | Aspiring Data Analyst</p>
 
 </footer>
 
